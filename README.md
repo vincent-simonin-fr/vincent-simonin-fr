@@ -8,10 +8,14 @@ I am currently working on integrating AI into the software development and deliv
 
 I am constantly working on microservice and modular monolithic architectures in .NET, focusing on implementation as well as observability, scalability and maintainability.
 
+I am also learning Kotlin Multiplatform, building an Android/iOS app step by step with Compose Multiplatform.
+
 <div align="center">
   <img src="https://cdn.simpleicons.org/dotnet" height="40" alt="dotnet logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin multiplatform logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
   <img width="12" />
@@ -46,5 +50,3 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-
