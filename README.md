@@ -32,8 +32,8 @@ I am also learning Kotlin Multiplatform, building an Android/iOS app step by ste
   <img src="https://cdn.simpleicons.org/claude" height="40" alt="claude logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/grafana" height="40" alt="grafana logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
 </div>
